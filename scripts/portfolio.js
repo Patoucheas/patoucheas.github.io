@@ -56,6 +56,11 @@
     }
   }
 
+  // The page only shows Interfaces for now. Set this to true to bring back the Covers and Index switch.
+  // Returning early also skips the remembered view, so nobody lands on a layout they can't leave.
+  const showSwitch = false
+  if (!showSwitch) return
+
   for (const button of buttons) button.addEventListener('click', () => select(button.dataset.mode))
   // Keep Back and case-study links in context. A fresh visit opens on the products.
   const returning = performance.getEntriesByType('navigation')[0]?.type === 'back_forward'
