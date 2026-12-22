@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6809031937">
   <title>LastSet — Kirk Patoucheas</title>
-  <meta name="description" content="A workout log that remembers what I lifted last time and tells me when to add weight.">
+  <meta name="description" content="LastSet is my free strength training app for iPhone. See how it tracks workouts, suggests your next lift and keeps the rest timer on your Lock Screen.">
   <meta name="author" content="Kirk Patoucheas">
   <meta name="theme-color" content="#fafaf8">
   <link rel="canonical" href="https://patoucheas.github.io/work/lastset/">
@@ -12,7 +13,7 @@
   <meta property="og:site_name" content="Kirk Patoucheas">
   <meta property="og:url" content="https://patoucheas.github.io/work/lastset/">
   <meta property="og:title" content="LastSet — Kirk Patoucheas">
-  <meta property="og:description" content="A workout log that remembers what I lifted last time and tells me when to add weight.">
+  <meta property="og:description" content="LastSet is my free strength training app for iPhone. See how it tracks workouts, suggests your next lift and keeps the rest timer on your Lock Screen.">
   <meta property="og:image" content="https://patoucheas.github.io/assets/social/lastset.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -22,7 +23,6 @@
   <link rel="preload" href="../../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../styles/site.css">
   <link rel="stylesheet" href="../../styles/project.css">
-  <noscript><style>.demo .figure-label, .lead-app, .workout { display: none }</style></noscript>
   <script defer src="../../scripts/site.js"></script>
   <script defer src="../../scripts/project.js"></script>
   <script defer src="../../scripts/lastset.js"></script>
@@ -60,11 +60,13 @@
           <div class="brief">
             <p class="statement">A workout log that tells me what to lift next.</p>
             <dl class="credits">
-              <div><dt>Project</dt><dd>In TestFlight</dd></div>
+              <div><dt>Project</dt><dd>Independent</dd></div>
               <div><dt>Role</dt><dd>Product design, iOS development</dd></div>
-              <div><dt>Platform</dt><dd>iPhone &amp; Apple Watch</dd></div>
+              <div><dt>Platform</dt><dd>iPhone</dd></div>
             </dl>
-            <a class="line-link" href="#product">Try the progression rule <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+            <a class="store-badge" href="https://apps.apple.com/us/app/lastset/id6809031937">
+              <img src="../../assets/lastset/app-store.svg" width="144" height="48" alt="Download LastSet on the App Store">
+            </a>
           </div>
         </div>
       </header>
@@ -114,48 +116,6 @@
           <p>I’d be sitting on a bench between sets, scrolling through old workouts to find one number. By the time I knew what to lift, half my rest was gone.</p>
           <p>I put the previous set beside today’s target. The program advances when a session ends, so missing Tuesday doesn’t cost me a workout. When I swap an exercise, the history records what I actually lifted.</p>
         </div>
-      </section>
-      <section id="product" class="demo" aria-labelledby="rep-title">
-        <div class="figure-label">
-          <span>Change the reps in any set to see the next workout.</span>
-          <span>Interactive demo · Sample session</span>
-        </div>
-        <div class="workout">
-          <div class="routine">
-            <h2 id="rep-title">Barbell bench press</h2>
-            <p>175 lb &nbsp;·&nbsp; 3 sets of 8–10 reps</p>
-            <div class="stepper">
-              <label for="set-1">Set 1</label>
-              <button type="button" data-step="-1" aria-label="Decrease reps in set 1" hidden>−</button>
-              <input id="set-1" type="number" inputmode="numeric" value="10" min="0" max="20">
-              <button type="button" data-step="1" aria-label="Increase reps in set 1" hidden>+</button>
-            </div>
-            <div class="stepper">
-              <label for="set-2">Set 2</label>
-              <button type="button" data-step="-1" aria-label="Decrease reps in set 2" hidden>−</button>
-              <input id="set-2" type="number" inputmode="numeric" value="10" min="0" max="20">
-              <button type="button" data-step="1" aria-label="Increase reps in set 2" hidden>+</button>
-            </div>
-            <div class="stepper">
-              <label for="set-3">Set 3</label>
-              <button type="button" data-step="-1" aria-label="Decrease reps in set 3" hidden>−</button>
-              <input id="set-3" type="number" inputmode="numeric" value="9" min="0" max="20">
-              <button type="button" data-step="1" aria-label="Increase reps in set 3" hidden>+</button>
-            </div>
-          </div>
-          <div class="recommendation" aria-live="polite" aria-atomic="true">
-            <h3>Next workout</h3>
-            <p class="weight"><span>175</span> lb</p>
-            <p class="reason">Keep the weight until all three sets reach 10 reps.</p>
-          </div>
-        </div>
-        <noscript>
-          <a class="fallback" href="../../assets/previews/lastset-progression.webp">
-            <img src="../../assets/previews/lastset-progression.webp" width="1600" height="657" alt="A sample bench press workout with sets of 10, 10 and 9 reps. The next session stays at 175 lb." loading="lazy">
-            <span>View full size · Sample data</span>
-          </a>
-        </noscript>
-        <noscript><p>Reach 10 reps in all three sets and LastSet adds 5 lb for next time.</p></noscript>
       </section>
       <section class="chapter">
         <h2>One timer across three screens</h2>

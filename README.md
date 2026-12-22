@@ -25,7 +25,7 @@ GitHub Pages serves the HTML, CSS, JavaScript, images and fonts directly. There 
 ## Check a change
 
 1. Load the homepage in a new tab. Check all three views, open a case study and go back.
-2. Try the LastSet rep controls, lead sorting, price history, budget categories, display delay and both ExpoTools markets.
+2. Check the LastSet gallery and App Store link, lead sorting, price history, budget categories, display delay and both ExpoTools markets.
 3. Open the full-size captures with a keyboard and close them with Escape.
 4. Check phone and desktop layouts, reduced motion and the static content with JavaScript disabled.
 5. Run `git diff --check` before committing.

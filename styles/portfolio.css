@@ -86,12 +86,23 @@
 }
 .caption .category { margin-top: .15em; }
 .caption .number, .caption .client { display: none; }
-.caption a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
-.caption a:focus-visible { outline: none; }
-.caption a:focus-visible::after { outline: 2px solid #2450ee; outline-offset: 4px; }
+/* The store link sits above the stretched case-study link. */
+.caption h3 a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.caption h3 a:focus-visible { outline: none; }
+.caption h3 a:focus-visible::after { outline: 2px solid #2450ee; outline-offset: 4px; }
+.store-link {
+  position: relative;
+  z-index: 2;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .19em;
+  white-space: nowrap;
+}
+.store-link::after { content: ""; position: absolute; inset: -.55em -.3em; }
 @media (hover: hover) {
   .entry:hover .print { scale: 1.045; }
-  .entry:hover .caption .arrow { transform: translate(12%, -12%); }
+  .entry:hover:not(:has(.store-link:hover)) .caption .arrow { transform: translate(12%, -12%); }
+  .store-link:hover { text-decoration-thickness: 2px; }
 }
 
 /* Keep one canonical link per project when switching between layouts. */
@@ -116,9 +127,9 @@
 [data-view="index"] :is(.client, .number) { display: block; }
 [data-view="index"] .category { margin: 0; }
 [data-view="index"] .arrow { width: .95em; height: .95em; }
-[data-view="index"] h3 { transition: transform .46s var(--ease); }
+[data-view="index"] h3 { transition: text-indent .46s var(--ease); }
 @media (hover: hover) {
-  [data-view="index"] .entry:hover h3 { transform: translateX(.27em); }
+  [data-view="index"] .entry:hover:not(:has(.store-link:hover)) h3 { text-indent: .27em; }
   [data-view="index"] .entry:hover .print { scale: 1.12; }
 }
 
@@ -135,6 +146,12 @@
 .about { align-self: center; padding-bottom: 2em; }
 .about .copy { margin: 2em 0 1.38em; }
 
+@media (min-width: 721px) and (max-width: 1100px) {
+  [data-view="index"] .caption { grid-template-columns: 4% 38% 31% 1fr auto; }
+}
+@media (max-width: 1100px) {
+  [data-view="index"] .ios-label { display: none; }
+}
 @media (max-width: 1000px) {
   .bio { gap: 6%; }
   .toolbar:has(.modes:not([hidden])) h2 { position: absolute; padding: 0; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }

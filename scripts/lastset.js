@@ -62,34 +62,4 @@
       select(phones.indexOf(phone))
     }
   }, true)
-
-  const workout = document.querySelector('.workout')
-  const reps = [...workout.querySelectorAll('input')]
-  function recommend() {
-    const ready = reps.every(field => field.validity.valid && field.valueAsNumber >= 10)
-    workout.classList.toggle('ready', ready)
-    workout.querySelector('.weight span').textContent = ready ? '180' : '175'
-    workout.querySelector('.reason').textContent = ready ?
-      'All three sets hit 10 reps. Add 5 lb and start at 8 reps.' :
-      'Keep the weight until all three sets reach 10 reps.'
-    for (const field of reps) {
-      field.previousElementSibling.disabled = +field.value <= 0
-      field.nextElementSibling.disabled = +field.value >= 20
-    }
-  }
-  for (const field of reps) {
-    field.addEventListener('input', recommend)
-    field.addEventListener('change', () => {
-      field.value = Math.max(0, Math.min(20, Math.round(+field.value || 0)))
-      recommend()
-    })
-    for (const button of field.parentNode.querySelectorAll('button')) {
-      button.hidden = false
-      button.addEventListener('click', () => {
-        field.stepUp(+button.dataset.step)
-        recommend()
-      })
-    }
-  }
-  recommend()
 })()
